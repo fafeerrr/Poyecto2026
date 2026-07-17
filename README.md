@@ -108,11 +108,15 @@ sqlcmd -S localhost,1433 -E -i DB_SCRIPTS/databaseSaintExperiences.sql
 - Configuración de variables de entorno (.env)
 - Estructura de carpetas (DB_SCRIPTS, ANTEPROYECTO)
 - Documentación inicial (README.md)
+- Configuración de Git y GitHub
 
 **FASE 2: DISEÑO E IMPLEMENTACIÓN DE BASE DE DATOS** ✅ **COMPLETADA**
 - Creación de scripts SQL
 - Estructura de tablas (Inventario, Clientes, Eventos, Ingresos, Empleados)
+- Tabla de Usuarios para sistema de login
+- Tabla de Logs del Sistema
 - Ejecución exitosa en SQL Server
+- Datos de prueba insertados (10 nuevos eventos)
 
 **FASE 3: ANÁLISIS DEL ANTEPROYECTO** ✅ **COMPLETADA**
 - Revisión completa del documento
@@ -122,7 +126,6 @@ sqlcmd -S localhost,1433 -E -i DB_SCRIPTS/databaseSaintExperiences.sql
 **FASE 4: DESARROLLO DE APLICACIÓN DE ESCRITORIO** 🔄 **EN PROGRESO**
 - Herramienta seleccionada: Visual Studio (Windows Forms)
 - Proyecto creado: Clientes-SaintExp
-- Tabla de Usuarios creada en base de datos para sistema de login
 - Formulario de registro elegante implementado con GDI+:
   - Formulario sin bordes (FormBorderStyle = None)
   - Fondo dividido (Art Deco izquierda, gradiente azul derecha)
