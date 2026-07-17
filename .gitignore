@@ -1,0 +1,22 @@
+# Archivos de entorno (contienen contraseñas)
+.env
+
+# Archivos generados por Visual Studio
+bin/
+obj/
+.vs/
+
+# Archivos de usuario de Visual Studio
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Archivos de compilación
+*.dll
+*.exe
+*.pdb
+
+# Archivos temporales
+*.tmp
+*.log

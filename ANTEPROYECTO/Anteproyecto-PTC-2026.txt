@@ -1,0 +1,951 @@
+﻿Core | Instituto Técnico Ricaldone 
+  
+  
+
+
+
+  
+  
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
+               
+
+
+ 
+ 
+
+
+INSTITUTO TÉCNICO RICALDONE
+DESARROLLO DE SOFTWARE  
+  
+ 
+TEMA 
+"PROYECTO TÉCNICO CIENTÍFICO”  
+ 
+ 
+  
+   
+DOCENTES: 
+
+
+Lic. William Andrade 
+Ing. Emerson González 
+ 
+   
+ 
+ 
+ALUMNOS: 
+
+
+Mario Andrés Meléndez Maravilla                                 20230615 
+Isaac Alexander Ávalos Valencia                                                    20230149
+Adriana José Menjívar Rodríguez                                20230236
+Fernando Daniel Jiménez Castro                                             20240943
+Katherine Elizabeth Leiva Rivera                                20250872
+Fernando Daniel Velado Mena                                                        20260067
+
+
+
+
+ 
+ 
+SAN SALVADOR CENTRO, 16 DE MAYO DE 2026 
+
+
+Índice de Contenidos
+Resumen                                                                                                                                    4
+Abstract                                                                                                                                     5
+Introducción                                                                                                                              6                                                                                                                             
+Capítulo I - Planteamiento del problema                                                                               7
+1.1 Antecedentes                                                                                                                       7
+1.2 Definición o planteamiento de estudio                                                                             7
+1.3 Objetivos de la investigación                                                                                            8
+1.4 Justificación                                                                                                                       8        
+1.4.1 Objetivo general                                                                                                             8                   
+1.4.2 Objetivos específicos                                                                                                      8
+1.5 Alcances y limitaciones de la investigación                                                                     9
+1.6.  Alcances y limitaciones de la investigación.                                                                  9
+1.6.1 Alcances del sistema                                                                                                       9
+1.6.2 Limitaciones del sistema                                                                                               10
+Capítulo I I - Marco Teórico                                                                                                 10
+2.1 Conclusión                                                                                                                        10
+2.1.1 Sistema de información                                                                                                10                              
+2.1.2 Base de datos                                                                                                                 10 
+2.1.3 Aplicación de escritorio                                                                                               10                             2.1.4 Gestión logística de eventos                                                                                         10                                    
+2.2  Teorías                                                                                                                             11  
+2.2.1 Teoría de Sistemas (Ludwig von Bertalanffy):                                                          11                                                               
+2.2.2 Teoría de la Gestión del ciclo de vida del evento                                                       11
+2.2.3 Teoría del Diseño Centrado en el Usuario                                                                  11
+2.3 Hipótesis                                                                                                                           12
+2.3.1 Hipótesis General                                                                                                         12
+2.3.2: Hipótesis Específicas                                                                                                   12
+Capítulo I I I  - Metodología                                                                                                 12
+3.1 Enfoque metodológico                                                                                                     12
+3.2 Diseño de la investigación                                                                                               13
+3.3 Población y muestra                                                                                                        13 
+3.4 Elaboración y valoración de instrumentos                                                                    13
+3.5 Trabajo de campo                                                                                                            14
+3.6 Desarrollo del Sistema                                                                                                      14 
+3.7 Gestión de datos y obtención de resultados                                                                    14 
+Capítulo I V - Presentación de resultados                                                                            15
+4.1 Introducción                                                                                                                      15
+4.2 Descripción y presentación de resultados                                                                      16 
+Capítulo V - Conclusiones                                                                                                     18
+5.1 Conclusión                                                                                                                        18
+Capítulo V I - Propuesta                                                                                                       21
+
+
+Índice de Tablas
+Tabla 1. Funcionalidades implementadas en el sistema y su impacto                             18
+Tabla 2, Presupuesto Recursos Humanos                                                                          28 
+Tabla 3, Presupuesto Recursos Materiales                                                                        29
+Tabla 4, Presupuesto Recursos Externos                                                                           29
+Tabla 5, Presupuesto Total estimado                                                                                  30
+Tabla 6, Cronograma de actividades                                                                                  30
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Resumen
+
+
+Este proyecto técnico-científico consiste en el diseño y desarrollo sobre un sistema de gestión sobre la organización de eventos sociales mediante una aplicación de escritorio en  C# con conexión a una base de datos en SQL Server. El objetivo principal es brindar una solución a los clientes, permitiéndoles elegir el paquete que mejor se adapte a sus necesidades, gustos,  preferencias y presupuestos, buscando facilitar el proceso a la hora de organizar eventos. De esta manera se reduciría la complejidad que normalmente implica realizar eventos, garantizando una fácil y mejor experiencia para el usuario. El sistema  también estará enfocado en la gestión interna del negocio. Esto permitirá llevar un control organizado y eficiente de toda la información, como el registro de los clientes, servicios y paquetes contratados, inventario de los materiales a utilizar (por ejemplo, decoraciones, mobiliario, equipos de sonido, etc), así como el control de los eventos programados en fechas específicas. Esto ayudará a evitar conflictos de horarios, mejorará la distribución de recursos y optimizará el funcionamiento general del negocio. Asimismo, el sistema permitirá saber en tiempo real la disponibilidad de los recursos para la realización de cada evento. Esto ayudará a prevenir la sobreutilización o falta de materiales, contribuyendo a una mejor planificación y toma de decisiones. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Abstract
+
+
+This technical-scientific project presents the design and development of a management system for organizing social events through a desktop application built in C# with a connection to a SQL Server database. The main objective is to provide a solution for clients, allowing them to choose the package that best suits their needs, preferences and budgets, simplifying the event planning process. In this way, it will reduce the complexity that organizing events normally implies, ensuring an easier and better user experience. The system will also be focused on the internal management of the business. This will permit an organized and efficient control of all the information, such as clients records, services and contracted packages(for example, decorations, furniture, sound equipment, etc), as well as the management of events scheduled on specific dates. This will help avoid scheduling conflicts, improve resources distribution, and optimize the overall operation of the business. 
+Likewise, the system will provide real-time information of the availability of resources required for each event. This will help prevent the overuse or shortage of materials, contributing to a better planification and decision-making. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Introducción
+
+
+La organización de eventos es una actividad fundamental en la sociedad actual, ya que permite la realización de reuniones sociales, celebraciones familiares, congresos empresariales, ferias, entre otros encuentros importantes. Sin embargo, para llevar a cabo un evento exitoso se requiere una adecuada planificación, coordinación y control de múltiples aspectos como fechas, actividades, invitados, proveedores, presupuesto, entre otros. En muchas ocasiones, estas tareas se realizan de forma manual o mediante diferentes herramientas que dificultan el seguimiento adecuado, generando retrasos, errores y desorden en el proceso.
+
+
+En la actualidad, muchas personas y empresas continúan organizando eventos de forma manual, utilizando agendas físicas, hojas de cálculo o diferentes aplicaciones separadas que no permiten una administración completa y ordenada. Esto dificulta el seguimiento de tareas pendientes, el control de pagos, la confirmación de asistentes y la supervisión general del evento. Además, la falta de centralización de la información puede provocar pérdida de datos importantes y errores en la toma de decisiones.
+
+
+Debido al avance de la tecnología y la necesidad de optimizar el tiempo y recursos, surge la propuesta de desarrollar un sistema organizador de eventos, diseñado para facilitar la administración integral de todo tipo de actividades sociales y empresariales, automatizando las tareas y mejorando la comunicación entre organizadores y clientes. El sistema permitirá gestionar en una sola plataforma todos los aspectos relacionados con la planificación de eventos, facilitando procesos como el registro de clientes, la programación de fechas, entre otros. Controlando así cada etapa de la organización del evento.
+
+
+
+
+
+
+
+
+Capítulo I - Planteamiento del problema 
+
+
+1.1 Antecedentes
+Actualmente, los eventos se organizan utilizando distintas herramientas digitales y físicas, aunque en muchos casos estas no están bien estructuradas y existe una mala organización. Las empresas o personas encargadas suelen utilizar aplicaciones de mensajería, hojas de cálculo, redes sociales y plataformas de gestión para coordinar actividades como reservaciones, invitados, decoración, cronogramas, sistemas de iluminación y sonido, además de los pagos. También se emplean sistemas en línea para vender entradas, enviar invitaciones y controlar la asistencia de los invitados.Sin embargo, algunos negocios o emprendimientos todavía realizan todos estos procesos de manera manual o escrita, lo que dificulta el control de la información y reduce tiempo importante al momento de organizar y gestionar los eventos. 
+
+
+¿Por qué se presentan casos de desorganización en este tipo de negocios?
+Esta situación puede generar desorganización y una mala planificación, causada principalmente por la falta de coordinación entre las personas encargadas. En muchas ocasiones, la información se maneja en diferentes medios, como mensajes, llamadas y papeles, lo que provoca errores, pérdida de datos y confusiones. Además, influyen factores como los cambios de último momento y la ausencia de herramientas tecnológicas adecuadas para administrar correctamente cada actividad del evento.
+
+
+
+
+
+
+1.2 Definición o planteamiento del estudio
+Los negocios de organización de eventos enfrentan diferentes dificultades en la administración de la información de los clientes. Entre las principales problemas se presentan las siguientes: 
+* Desorganización en las fechas de eventos y reservas.
+* Dificultad para administrar paquetes y servicios ofrecidos.
+* Problemas en el control del inventario disponible.
+* Riesgo de pérdida de información importante.
+* Procesos lentos al momento de registrar o buscar datos.
+
+
+Estas dificultades afectan la eficiencia de los negocios y pueden ocasionar grandes errores en la planificación de los eventos. Por ello, se propone una aplicación de escritorio para clientes y administradores, que facilite la gestión de eventos, mejore el control de la información y optimice los procesos administrativos.
+
+
+1.3 Pregunta de investigación
+¿De qué manera una aplicación de escritorio puede mejorar la organización y gestión de eventos en un negocio dedicado a la planificación de eventos?
+
+
+1.4. Objetivos de la investigación
+
+
+1.4.1 Objetivo general: 
+Desarrollar un sistema informático en C# que permita gestionar de manera eficiente la organización de eventos, incluyendo el control de clientes, paquetes de servicio, inventario y programación de eventos. 
+
+
+1.4.2 Objetivos específicos: 
+1. Desarrollar una base de datos que permita almacenar información de los clientes, eventos, servicios e inventario.
+2. Implementar una aplicación de escritorio que facilite la gestión de paquetes, registro de los clientes y la programación de los eventos.
+3. Optimizar el control del inventario para saber la disponibilidad de materiales en tiempo real.
+
+
+
+
+1.5.  Justificación
+El desarrollo de este sistema es importante ya que ayuda a mejorar la organización y administración de los negocios dedicados a la planificación de eventos.
+Actualmente, muchos de estos procesos se realizan de forma manual, lo que puede generar desorden, la pérdida de información y dificultades en la coordinación de actividades.
+
+
+Este sistema permitirá al negocio llevar un control más eficiente de los clientes, los eventos y el inventario, facilitando así la toma de decisiones y evitando conflictos en la programación de los eventos.
+        
+Asimismo, también beneficiará a los clientes al brindarles una forma más clara y organizada de seleccionar los paquetes de servicios según sus necesidades y presupuesto, mejorando su experiencia en la planificación de eventos.
+
+
+1.6.  Alcances y limitaciones de la investigación.
+
+
+1.6.1 Alcances del sistema
+
+
+El sistema incluirá los siguientes módulos:
+1. Registro y gestión de clientes y administradores
+2. Gestión de paquetes de servicios
+3. Registro y programación de eventos
+4. Control de inventario (decoraciones, mobiliario y equipos)
+5. Consulta de disponibilidad de recursos 
+6. Visualización de eventos programados
+7. Gestión de estados de “pago”
+
+
+
+
+1.6.2 Limitaciones del sistema
+
+
+El sistema no incluirá:
+1. Aplicación móvil (sólo será de escritorio)
+2. Conexión en tiempo real con otros sistemas externos
+3. Módulos avanzados como inteligencia artificial o automatización compleja
+4. Uso en múltiples sucursales (solo un negocio)
+5. Pagos en línea
+
+
+
+
+CAPÍTULO II – Marco Teórico
+
+
+2.1 Conceptos
+
+
+2.1.1 Sistema de información:
+Conjunto de componentes interrelacionados que recolectan, procesan, almacenan y distribuyen información para apoyar la toma de decisiones, la coordinación y el control dentro de una organización.  
+
+
+2.1.2 Base de datos: 
+Conjunto organizado de datos que permite el almacenamiento y recuperación eficiente de información. En este proyecto, se utilizará SQL Server para gestionar la información de clientes, propietarios, productos, reservas y pagos.  
+
+
+2.1.3 Aplicación de escritorio: 
+Es un sistema informático que se ejecuta directamente en el sistema operativo de una computadora. A diferencia de las aplicaciones web,no requiere conexión constante para funcionar, lo que la convierte en  una herramienta fiable para gestionar cronogramas y presupuestos, permitiendo centralizar toda la logística de la organizadora de eventos. 
+
+
+2.1.4 Gestión logística de eventos:
+Conjunto de procesos y tareas administrativas que permiten planificar y coordinar cada detalle de una celebración, incluyendo la programación de fechas, el registro de presupuestos, la reserva de paquetes y servicios (como banquetes o decoración), el control de proveedores y la facturación de eventos realizados. 
+
+
+2.2  Teorías
+
+
+2.2.1 Teoría General de Sistemas (Ludwig von Bertalanffy): 
+Esta teoría es la base del software y plantea que la aplicación no es solo un conjunto de códigos, sino un sistema de partes interrelacionadas que trabajan juntas para un objetivo común,en este caso la realización exitosa de un evento. 
+
+
+2.2.2 Teoría de la Gestión del ciclo de vida del evento: 
+Esta teoría plantea que un evento no es un momento aislado, sino un proyecto con fases críticas interconectadas que requieren una administración sistemática. La aplicación de escritorio actúa como el soporte tecnológico que asegura que cada fase se cumpla sin errores humanos. 
+
+
+2.2.3 Teoría del Diseño Centrado en el Usuario: 
+Esta teoría aplicada al desarrollo de tu software plantea que el sistema no debe diseñarse pensando solo en las funciones técnicas, sino en la facilidad de uso y la eficiencia de quien lo opera. En el contexto de una organizadora de eventos, el software debe ser una extensión natural de tu flujo de trabajo. 
+
+
+
+
+2.3 Hipótesis 
+
+
+2.3.1 Hipótesis General: 
+La implementación de un sistema de gestión digital desarrollado en C# y SQL Server permitirá a las organizadoras de eventos optimizar la logística y el manejo de la información de sus proyectos, reduciendo errores en la programación de servicios y mejorando la calidad de la atención al cliente. 
+
+
+2.3.2: Hipótesis Específicas:
+Si los paquetes y servicios se registran de forma digital en SQL Server, entonces se podrán generar cotizaciones automáticas en C# que agilicen el proceso de venta y personalización.
+
+
+Si se digitalizan los cronogramas y la logística del evento, entonces los organizadores podrán acceder rápidamente a la hoja de ruta durante el montaje, optimizando la coordinación operativa.
+
+
+Si se implementa un módulo de reservas y disponibilidad, entonces se reducirá el riesgo de duplicidad de fechas y se organizará de manera eficiente la agenda de la empresa.
+
+
+
+
+Capítulo III  - Metodología 
+
+
+3.1 Enfoque metodológico
+Para el desarrollo de este proyecto se utilizó un enfoque cuantitativo, ya que se buscó medir de forma objetiva los beneficios que puede brindar un sistema informático en la gestión de una organizadora de eventos. Este tipo de enfoque nos permitió recopilar datos específicos sobre los errores más comunes en la administración de presupuestos, la duplicidad de fechas en la agenda y el control de servicios contratados, y cómo un sistema digital desarrollado en C# y SQL Server podría reducir esos errores, optimizando la precisión de la información y los tiempos de respuesta hacia el cliente. 
+
+
+3.2 Diseño de la investigación
+El diseño de la presente investigación es de tipo no experimental y transversal. Se define como no experimental debido a que se observarán los procesos actuales de la organizadora de eventos en su contexto natural, sin manipular deliberadamente las variables, para identificar las deficiencias en el manejo de la información. Asimismo, es transversal, ya que la recolección de datos y el análisis de los requerimientos para el sistema en C# y SQL Server se realizan en un único momento en el tiempo. Este diseño permitirá establecer una base sólida para el desarrollo de la aplicación, asegurando que las funcionalidades de la base de datos respondan fielmente a las necesidades reales detectadas durante la fase de diagnóstico.  
+
+
+3.3 Población y muestra 
+La población estuvo conformada por personas particulares que han contratado o gestionado servicios de planificación de eventos a nivel local. Para la muestra, se contó con la participación de 71 personas de forma voluntaria, quienes brindaron información sobre sus experiencias y perspectivas. La muestra se eligió considerando que estas personas representan clientes potenciales o usuarios del negocio, y su opinión permite identificar necesidades reales que el sistema debe resolver. 
+
+
+3.4 Elaboración y valoración de instrumentos
+Para el levantamiento de información, se elaboró un cuestionario digital dirigido al público general que ha gestionado o contratado servicios de eventos. Esta herramienta, estructurada en 15 preguntas clave, nos permitió conocer de primera mano los problemas reales y las frustraciones que enfrentan los usuarios en su día a día, específicamente en áreas como la gestión de pagos, la falta de control en los paquetes de servicios y las deficiencias en la comunicación. 
+
+
+
+
+3.5 Trabajo de campo
+El trabajo de campo consistió en aplicar la encuesta a los participantes seleccionados, recopilando información sobre los problemas que enfrentan al organizar eventos sociales y su opinión sobre la implementación de un sistema informático para mejorar dicho proceso.Además, se realizó observación indirecta sobre cómo se manejan actualmente los procesos de organización de eventos, tomando en cuenta la forma en que se registran clientes, fechas y pagos, y cómo se administra el inventario de recursos.
+3.6 Desarrollo del sistema 
+Con base en los datos obtenidos y las necesidades detectadas en la encuesta de 71 respuestas, se procedió al diseño y desarrollo de la aplicación de escritorio para negocios y empresas organizadoras de eventos. Para esto se utilizó el lenguaje de programación C# y el sistema gestor de base de datos SQL Server. Se dividió el proceso en varias etapas: análisis de requerimientos basados en las problemáticas de gestión, diseño de la base de datos e interfaz, codificación de los módulos de control, pruebas de funcionamiento y ajustes finales. 
+3.7 Gestión de los datos y obtención de resultados
+Los datos obtenidos mediante la encuesta fueron organizados en tablas y representados mediante porcentajes, con el objetivo de identificar los problemas más frecuentes en la organización de eventos sociales.
+Posteriormente, se analizaron los resultados para determinar cuáles funciones serían prioritarias en el desarrollo del sistema. Los hallazgos permitieron establecer la importancia de incluir módulos como control de agenda de eventos, control de pagos y administración de inventario, debido a que fueron las necesidades más mencionadas por los encuestados.
+Finalmente, los resultados se utilizaron para comparar el estado actual del negocio con el estado esperado al implementar el sistema, demostrando que una solución digital puede mejorar significativamente la organización, reducir errores y optimizar el funcionamiento general del negocio.
+
+
+Capítulo IV - Presentación de resultados
+
+
+4.1 Introducción
+En este capítulo se presentarán los resultados que se obtuvieron a lo largo de todo el proceso de investigación y desarrollo del sistema de gestión de organización de eventos. La información recolectada a través de encuestas, fue fundamental para identificar los problemas más frecuentes a la hora de organizar eventos
+
+
+El análisis de estos datos permitió validar la hipótesis general del estudio, la cual proponía que la implementación de un sistema desarrollado en C# y SQL Server contribuye significativamente a mejorar la eficiencia al organizar eventos. Asimismo, los resultados se vinculan con los objetivos específicos del proyecto, demostrando cómo el sistema contribuye a resolver problemas concretos detectados durante el trabajo de campo.
+
+
+Los hallazgos obtenidos se presentan de manera clara, con el apoyo de tablas y figuras, y son interpretados a la luz de las teorías explicadas en el marco teórico, en particular la Teoría General de Sistemas y la Teoría del Diseño Centrado en el Usuario, las cuales fundamentan la importancia de contar con una estructura organizada y precisa para el tratamiento de datos.
+
+
+
+
+
+
+
+
+
+
+4.2 Descripción y presentación de resultados
+Durante la fase de recolección de datos, se aplicó un cuestionario digital a través de la plataforma Google Forms estructurado en 15 preguntas, el cual obtuvo una muestra de 71 respuestas por parte del público general. A partir de este método, se identificaron varios problemas comunes y necesidades críticas desde la perspectiva del cliente que impactan negativamente la experiencia al contratar servicios de planificación.
+Entre los hallazgos más relevantes, organizados según los apartados evaluados, se destacan los siguientes:
+* Problemas actuales en la gestión: La mayoría de los encuestados reportó haber experimentado retrasos, desorganización en los cronogramas y fallas de comunicación con los organizadores debido al uso de registros manuales. Esta situación generaba errores en la logística y malentendidos en las fases clave del evento.
+* Deficiencias en servicios y paquetes: Se evidenció una falta de claridad en la personalización de los servicios. Los usuarios manifestaron dificultades para conocer con precisión qué incluía cada paquete contratado, lo que limitaba la flexibilidad y la adaptación a sus necesidades reales.
+* Falta de control y transparencia en los pagos: Se encontró que el control financiero se lleva a cabo de manera informal o desorganizada. Los clientes señalaron la ausencia de un sistema digitalizado que les permita rastrear sus abonos, presupuestos y comprobantes de pago de forma segura y en tiempo real.
+El sistema desarrollado en C# con base de datos SQL Server fue diseñado específicamente para abordar estas deficiencias. Entre sus funcionalidades principales destacan:
+-Módulo de información general y registro de clientes.
+-Gestión y personalización de servicios y paquetes de eventos de forma estructurada.
+-Módulo de control de cronogramas y logística para resolver los problemas actuales de      organización.
+-Sistema de control de pagos y presupuestos
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figura 1. Comparación de problemas en la gestión de organización de eventos
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Tabla 1. Funcionalidades implementadas en el sistema y su impacto 
+
+
+Funcionalidad del sistema                     Problematica                                      Resultado esperado 
+
+
+Sistema de control de pagos          Falta de control y transparencia                    Cuentas claras 
+            
+Módulo de registro de clientes       Problemas en la gestión                                Orden y seguridad     
+ 
+Gestión de servicios y                    Deficiencias en servicios                              Transparencia total                                                                                               
+ paquetes                                         paquetes                                                        al cliente
+
+
+
+
+Capítulo V - Conclusiones
+
+
+Conclusión del objetivo general
+El desarrollo de este sistema permitirá mejorar la organización y gestión de los eventos, asimismo demostrando la utilidad de la tecnología en los negocios reales.
+
+
+Conclusión del objetivo específico 1
+El diseño de la base de datos permitirá almacenar la información de una manera estructurada, evitando pérdidas y facilitando su acceso.
+
+
+Conclusión del objetivo específico 2
+La implementación de la aplicación en C# facilitará la gestión de clientes, eventos y servicios, haciendo más eficiente el trabajo administrativo.
+
+
+
+
+Conclusión del objetivo específico 3
+El control del inventario permitirá conocer la disponibilidad de los recursos, evitando problemas en la planificación de eventos.
+
+
+Conclusión general
+En general, este proyecto busca demostrar cómo un sistema informático puede mejorar la organización, eficiencia y calidad del servicio en un negocio de eventos, facilitando tanto la gestión interna como la experiencia del cliente.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+ Core | Instituto Técnico Ricaldone 
+
+
+
+  
+  
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
+
+
+
+
+ 
+ 
+INSTITUTO TÉCNICO RICALDONE
+DESARROLLO DE SOFTWARE  
+  
+ 
+TEMA 
+"PROPUESTA”  
+ 
+ 
+  
+
+DOCENTES: 
+
+
+Lic. William Andrade 
+Ing. Emerson González 
+ 
+   
+ 
+ 
+ALUMNOS: 
+
+
+Mario Andrés Meléndez Maravilla                                 20230615 
+Isaac Alexander Ávalos Valencia                                                    20230149
+Adriana José Menjívar Rodríguez                                20230236
+Fernando Daniel Jiménez Castro                                             20240943
+Katherine Elizabeth Leiva Rivera                                20250872
+Fernando Daniel Velado Mena                                                        20260067
+
+
+
+
+       SAN SALVADOR CENTRO, 16 DE MAYO DE 2026
+
+
+
+
+
+
+CAPÍTULO VI -  Propuesta
+
+
+Resumen                                                                                                                                  21
+Abstract                                                                                                                                   22
+6.1 Propuesta                                                                                                                           22
+1. Objetivo                                                                                                                               23
+2. Problemática a resolver                                                                                                     23
+3. Solución propuesta                                                                                                             24 
+3.1 Módulo de registro y programación de eventos                                                             24
+3.2 Módulo de gestión de paquetes y servicios                                                                     24
+3.3 Módulo de control de inventario y disponibilidad de recursos                                    24
+3.4 Módulo de registro, gestión de clientes y administración                                             24
+3.5 Módulo de gestión de pagos                                                                                             25
+4. Justificación del proyecto                                                                                                  25
+6.1.1 Tecnologías por utilizar                                                                                                26
+6.1.2 Alcances del Sistema                                                                                                     27
+6.1.3 Limitaciones del Sistema                                                                                              28
+6.1.4 Presupuesto                                                                                                                    28
+6.1.5 Cronograma de actividades                                                                                          30
+
+
+
+
+Resumen
+Este proyecto propone el desarrollo de una aplicación de escritorio desarrollada en C# con conexión a SQL Server, orientada a la gestión integral y logística de organizadores de eventos. La solución permite centralizar el control de agendas y cronogramas, gestionar de manera precisa los flujos financieros, automatizar el registro de proveedores y coordinar la logística en tiempo real, además de incluir la generación de reportes administrativos y de control. Surge como respuesta a las problemáticas actuales del sector, donde la dependencia de procesos manuales o herramientas fragmentadas suele generar desorganización, errores críticos en el procesamiento de pagos y una evidente falta de coordinación logística durante la ejecución de los eventos. El sistema busca optimizar la eficiencia operativa, garantizar la seguridad e integridad de la información y mitigar el margen de error humano en beneficio del público general que demanda estos servicios. Para su construcción se emplearán tecnologías del ecosistema de Microsoft mediante Visual Studio y el gestor de bases de datos relacionales SQL Server, complementado con herramientas de diseño UI/UX como Figma para asegurar una interfaz intuitiva y fluida. 
+
+
+Abstract
+This project proposes the development of a desktop application built in C# with a connection to SQL Server, designed for the comprehensive management and logistics of event planning companies. The solution centralizes schedule and timeline control, accurately manages financial workflows, automates vendor registration, and coordinates real-time logistics, while also providing administrative and control reporting features. It arises as a direct response to current industry challenges, where reliance on manual processes or fragmented tools frequently leads to disorganization, critical payment processing errors, and a clear lack of logistical coordination during event execution. The system aims to optimize operational efficiency, guarantee data security and integrity, and reduce human error to benefit the general public requiring these services. The software development ecosystem utilizes Microsoft technologies through Visual Studio and the SQL Server relational database management system, complemented by UI/UX design tools like Figma to ensure an intuitive and seamless user interface. 
+
+
+6.1 Propuesta
+Propuesta de Proyecto: Sistema de Gestión y Organización de Eventos, orientado a mejorar la administración y planificación de eventos de cualquier tipo. El sistema permitirá gestionar de manera eficiente las actividades relacionadas con la organización de eventos desde la perspectiva de administradores, usuarios y clientes, facilitando la interacción entre todas las partes involucradas.
+La aplicación estará diseñada para ser utilizada por distintos tipos de usuarios y adaptarse a diferentes ámbitos, como eventos sociales, corporativos, académicos y culturales. Además, contribuirá a reducir el tiempo y esfuerzo dedicado a la planificación, coordinación y control de eventos, permitiendo realizar estos procesos de forma más rápida, organizada y sencilla.
+
+
+
+
+1. Objetivo
+Desarrollar una aplicación de escritorio en C# con conexión a SQL Server, la cual será destinada a mejorar la gestión de la organización de eventos. El sistema permitirá registrar y administrar de manera eficiente los clientes y administradores, la gestión de los paquetes y servicios, la programación de eventos, el control de inventario (decoración, mobiliario, equipo, etc), la consulta de disponibilidad de recursos, la visualización de eventos programados y la gestión de estados de pago. Con ello se busca mejorar y agilizar todos los procesos a la hora de organizar cada evento.
+
+
+2. Problemática a resolver
+Actualmente hay muchos inconvenientes a la hora de organizar eventos, lo que genera los siguientes problemas:
+
+
+* Desorganización en las fechas de eventos y reservas: Muchos eventos sufren problemas con las reservas y las fechas, lo que genera una mala organización y descoordinación a la hora de llevarse a cabo.
+* Deficiencias en servicios y paquetes: Muchas veces no hay una administración adecuada de los paquetes y los servicios, ya que puede no haber una gestión adecuada de todo lo que los paquetes incluyen o no hay una buena gestión a la hora de contratar y pagar servicios
+* Problemas en el control del inventario disponible: Uno de los mayores problemas a la hora de organizar eventos es el mal control de todos los recursos que están en el inventario, al no llevar un correcto control, surgen deficiencias a la hora de contratar y pagar servicios y paquetes
+* Riesgo de pérdida de información importante: Hay información que no se encuentra centralizada ni asegurada digitalmente, lo que hace más propenso a que haya una pérdida o inaccesibilidad de datos.
+* Falta de control y transparencia en los pagos: Dificultad para llevar un control claro de pagos, servicios y deudas
+
+
+3. Solución propuesta
+El sistema está conformado por los siguientes módulos funcionales:
+
+
+3.1 Módulo de registro y programación de eventos:
+* Registro completo de cada cliente (información personal).
+* Programación y logística del evento.
+* Control financiero y métodos de pago
+
+
+3.2 Módulo de gestión de paquetes y servicios:
+* Flujo de cotización y personalización.
+* Propuesta de interfaz (panel de administración).
+
+
+3.3 Módulo de control de inventario y disponibilidad de recursos:
+* Flujo de alerta de disponibilidad.
+* Control de pérdida de daños (post-evento).
+
+
+3.4 Módulo de registro, gestión de clientes y administración
+* Panel de control administrativo.
+* Gestión de roles y permisos.
+* Resumen del ecosistema de la plataforma (gestión de paquetes y servicios, registro y programación, control de inventario, administración),
+
+
+
+
+
+
+3.5 Módulo de gestión de pagos:
+* Reglas de negocio y flujo financiero.
+* Integración con pasarelas de pagos.
+* Interfaz de usuario: estado de cuenta del evento.
+* Alertas automáticas de cobranza preventiva.
+
+
+4. Justificación del Proyecto
+La organización de eventos implica el manejo de una gran cantidad de información logística, administrativa y financiera. La implementación de este sistema garantiza múltiples beneficios para la realización de los eventos:
+ 
+* Optimización del tiempo: Permite organizar eventos sin tener que realizar tareas repetitivas, permitiendo que el equipo de trabajo se enfoque en la parte creativa y atención al cliente. 
+
+
+* Control de inventario: Permite llevar un registro de los servicios disponibles, evitando pérdidas financieras por materiales dañados o extraviados. 
+
+
+* Control logístico: Asegura que todo lo planificado se cumpla a la perfección y a tiempo para el día del evento. 
+
+
+* Atención más profesional: Los clientes y propietarios reciben un servicio más organizado, con recordatorios, registro de inventario y calendario.
+
+
+* Control de pagos: Asegura que los clientes obtengan transparencia total con la contratación de eventos y servicios.
+
+
+
+
+
+
+6.1.1 Tecnologías por utilizar
+
+
+• Visual Studio Community 2022: Se utilizará para la creación de la aplicación de
+escritorio y el sitio web del proyecto, que servirá para darle mantenimiento a los
+datos de la base de datos de SQL Server EXPRESS o Azure SQL Database. Los mantenimientos consisten en agregar, actualizar, eliminar y consultar datos.
+Para la creación del sistema de escritorio y sitio web se deberá utilizar el lenguaje de programación C# bajo .NET Framework 4.8 utilizando Windows Forms y Web Forms
+respectivamente.
+• SQL Server EXPRESS 2022 o Azure SQL Database: Se utilizará para almacenar los datos que provengan del sistema y del sitio web.
+• SQL Server Management Studio 19.2 o superior: Servirá para la administración gráfica de las bases de datos creadas con SQL Server y Azure SQL DataBase.
+• Visual Studio Code: Se utilizará como editor para la creación de páginas web
+relacionada con el proyecto PTC que los estudiantes estarán desarrollando.
+• FIGMA: Es una herramienta en línea que se utilizará para la creación de los diseños
+de interfaces, tanto del sistema de escritorio, sitio web y página web informativa.
+• Paquete de Office: Se creará la documentación que respalde el proceso de
+investigación, elaboración y funcionamiento del sistema de escritorio y sitio web.
+• HTML 5 y CSS 3: Se utilizará para crear el sitio web del proyecto y página
+informativo, el cual debe ser de carácter informativo para dar a conocer el proyecto
+realizado, donde se plasmarán todos los elementos necesarios para que las personas
+conozcan el proyecto por medio de internet. De acuerdo con lo anterior, cada
+equipo deberá subir a internet el sitio web creado, de preferencia buscar un servicio
+gratuito para llevar a cabo este fin, como parte de la práctica del proyecto.
+• JavaScript: Puede ser utilizado en el sitio web para efectos de darle una mayor
+vistosidad y hacerlo atractivo, siendo algo opcional para que cada equipo lo evalúe.
+• GitHub: Es una herramienta esencial para los desarrolladores de software que ayuda a mejorar el flujo de trabajo y promueve la colaboración, así mismo mantiene un control de versiones del proyecto. 
+
+
+6.1.2 Alcances del sistema
+
+
+* Alcance funcional: El sistema automatizará e ciclo de vida completo de un evento, desde el primer contacto con el cliente hasta el cierre financiero post-evento, dividido en los siguientes módulos:
+
+
+        -Módulo de clientes y administración.
+        -Módulo de registro y programación.
+-Módulo de paquetes, servicios e inventario.
+-Módulo de gestión y pagos.
+
+
+* Fuera de alcance: Para mantener el proyecto viable en su primera fase, quedan excluidos en los siguientes puntos:
+        
+        -Pasarela de pago propia.
+        -Contabilidad formal completa.
+        -Proveedores autónomos.
+        -Portal autogestionable para invitados.
+
+
+* Alcance tecnológico y entorno de ejecución: 
+
+
+Arquitectura: aplicación web, accesible desde computadoras, tablets y smartphones por el staff de logística en los salones de eventos.
+
+
+Preparación fiscal: Base de datos adaptada para la estructura de facturación electrónica.
+
+
+6.1.3 Limitaciones del sistema
+
+
+* Limitaciones técnicas y de infraestructura: al ser una plataforma centralizada para que todo el staff vea las actualizaciones en tiempo real, el sistema no funcionará sin conexión e internet. El control de pérdidas y daños post-evento depende enteramente del factor humano. El sistema no cuenta con escaneo de códigos de barra o chips para las vajillas o manteles.
+
+
+* Limitaciones operativas y de negocio: Debido a que los bancos en El Salvador no ofrecen consultas abiertas de saldos para cuentas corrientes de forma masiva o económica, el sistema no puede verificar automáticamente si una transferencia bancaria ya cayó.
+
+
+
+
+6.1.4 Presupuesto
+
+
+Tabla 2, Presupuesto Recursos Humanos
+
+
+  
+
+
+
+
+
+
+
+
+
+Tabla 3, Presupuesto Recursos Materiales
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Tabla 4, Presupuesto Recursos Externos
+
+
+  
+
+
+
+
+
+
+
+Tabla 5, Presupuesto Total estimado
+
+
+  
+
+
+
+6.1.5 Cronograma de actividades
+
+
+Tabla 6, Cronograma de actividades  bla 6, Cronograma de actividades
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Anexos
+
+
+Boceto
+https://www.figma.com/design/sD2wMe95farMnf8edhsCUZ/boceto-saint-experiences?node-id=0-1&t=sftWnOBzwh798a40-1
+
+
+             Bibliografías
+Microsoft. (2024). C# Guide – .NET documentation. Recuperado de https://learn.microsoft.com/en-us/dotnet/csharp/
+W3Schools. (s. f.). C# Tutorial (C Sharp). Recuperado de https://www.w3schools.com/CS/index.php
+Microsoft. (s. f.). C#: un lenguaje de programación moderno y de código abierto. Recuperado de https://dotnet.microsoft.com/es-es/languages/csharp
+Gestiopolis. (2020, marzo 23). Administración científica, fundamentos y principios de Taylor. Recuperado de https://www.gestiopolis.com/administracion-cientifica-fundamentos-y-principios-de-taylor/
+Academia.edu. (s. f.). Sistemas de Información: Principios y Aplicaciones. Recuperado de https://www.academia.edu/29715603/Sistemas_De_Informaci%C3%B3n_Principios_y_Aplicaciones
+(n. d.). Administración de los sistemas de información. Recuperado de https://gc.scalahed.com/recursos/files/r161r/w24796w/Administracion_SI.pdf
+              Codecademy. (s. f.). Learn C#. Recuperado https://www.codecademy.com/learn/learn-c-sharp

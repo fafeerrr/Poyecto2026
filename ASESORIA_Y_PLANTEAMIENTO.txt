@@ -1,0 +1,275 @@
+ASESORÍA Y PLANTEAMIENTO - PROYECTO SAINT EXPERIENCES
+Proyecto Técnico Científico 2026 - Instituto Técnico Ricaldone
+================================================================
+
+FECHA: 16 de julio de 2026
+ASESOR: Cascade (Asistente de Desarrollo de Software)
+PROYECTO: Sistema de Gestión de Eventos - Saint Experiences
+
+================================================================
+FASE 1: CONFIGURACIÓN INICIAL DEL PROYECTO
+================================================================
+
+INDICACIONES PUNTUALES:
+
+1. CONFIGURACIÓN DE VARIABLES DE ENTORNO
+   - Crear archivo .env en la raíz del proyecto
+   - Configurar credenciales de base de datos MS SQL Server
+   - Variables establecidas:
+     * DB_HOST=localhost
+     * DB_PORT=1433
+     * DB_NAME=SaintExperiences
+     * DB_USER=replicador
+     * DB_PASSWORD=ptc$2026
+     * DB_DRIVER=msql
+
+2. ESTRUCTURA DE CARPETAS
+   - Crear carpeta DB_SCRIPTS para scripts SQL
+   - Crear carpeta ANTEPROYECTO para documentación
+   - Mantener organización clara del proyecto
+
+3. DOCUMENTACIÓN
+   - Crear archivo README.md como guía central del proyecto
+   - Documentar cada paso del desarrollo
+   - Registrar configuraciones y comandos utilizados
+
+================================================================
+FASE 2: DISEÑO E IMPLEMENTACIÓN DE BASE DE DATOS
+================================================================
+
+INDICACIONES PUNTUALES:
+
+1. CREACIÓN DE BASE DE DATOS
+   - Script simplificado para estudiantes de bachillerato
+   - Verificar existencia antes de crear para evitar errores
+   - Script: create_database.sql
+   - Comando: sqlcmd -S localhost,1433 -E -i DB_SCRIPTS/create_database.sql
+
+2. ESTRUCTURA DE TABLAS
+   - Script completo: databaseSaintExperiences.sql
+   - Tablas implementadas:
+     * Inventario (37 productos)
+     * ClientesSaintExperiences (20 clientes)
+     * Eventos (20 eventos)
+     * Ingresos (20 registros de pagos)
+     * Empleados (20 empleados)
+
+3. RELACIONES ENTRE TABLAS
+   - Eventos → Clientes (FOREIGN KEY IdCliente)
+   - Ingresos → Clientes (FOREIGN KEY IdCliente)
+   - Usar IDENTITY(1,1) para auto-incremento de IDs
+
+4. DATOS DE PRUEBA
+   - Incluir datos realistas para El Salvador
+   - Diversificar tipos de eventos (bodas, cumpleaños, conferencias)
+   - Incluir diferentes métodos de pago
+   - Registrar empleados con diversos cargos y salarios
+
+5. EJECUCIÓN DE SCRIPTS
+   - Usar autenticación de Windows si falla autenticación SQL
+   - Comando: sqlcmd -S localhost,1433 -E -i DB_SCRIPTS/databaseSaintExperiences.sql
+   - Verificar que todas las tablas se creen correctamente
+   - Confirmar inserción de datos de prueba
+
+================================================================
+FASE 3: ANÁLISIS DEL ANTEPROYECTO
+================================================================
+
+INDICACIONES PUNTUALES:
+
+1. REVISIÓN DE DOCUMENTO
+   - Analizar Anteproyecto-PTC-2026.txt completamente
+   - Identificar objetivos generales y específicos
+   - Verificar alineación con base de datos implementada
+
+2. OBJETIVOS DEL PROYECTO
+   - Objetivo General: Sistema en C# para gestión de eventos
+   - Objetivos Específicos:
+     * Base de datos para clientes, eventos, servicios e inventario ✅
+     * Aplicación de escritorio para gestión de paquetes y programación
+     * Control de inventario en tiempo real
+
+3. TECNOLOGÍAS ESPECIFICADAS
+   - Lenguaje: C#
+   - Base de Datos: SQL Server
+   - Tipo: Aplicación de escritorio
+
+4. METODOLOGÍA
+   - Enfoque cuantitativo
+   - Diseño no experimental y transversal
+   - Muestra: 71 participantes
+   - Instrumento: Cuestionario Google Forms (15 preguntas)
+
+5. RESULTADOS DE INVESTIGACIÓN
+   - Problemas identificados: desorganización, falta de control, comunicación deficiente
+   - Soluciones propuestas: módulos de gestión integrados
+   - Funcionalidades clave: registro clientes, gestión paquetes, control pagos
+
+================================================================
+FASE 4: DESARROLLO DE APLICACIÓN DE ESCRITORIO (PENDIENTE)
+================================================================
+
+INDICACIONES PUNTUAALES:
+
+1. CONFIGURACIÓN DE PROYECTO C#
+   - Crear proyecto Windows Forms o WPF
+   - Configurar conexión a base de datos SQL Server
+   - Implementar patrón de diseño MVC o MVVM
+
+2. MÓDULOS A DESARROLLAR
+   - Módulo de registro y gestión de clientes
+   - Módulo de gestión de paquetes de servicios
+   - Módulo de registro y programación de eventos
+   - Módulo de control de inventario
+   - Módulo de consulta de disponibilidad de recursos
+   - Módulo de visualización de eventos programados
+   - Módulo de gestión de estados de pago
+
+3. INTERFAZ DE USUARIO
+   - Diseño centrado en el usuario (Teoría del Diseño Centrado en el Usuario)
+   - Interfaz intuitiva para estudiantes y principiantes
+   - Navegación clara entre módulos
+   - Validación de datos en formularios
+
+4. CONEXIÓN A BASE DE DATOS
+   - Usar System.Data.SqlClient o Entity Framework
+   - Implementar conexión segura usando variables de entorno
+   - Manejo de errores y excepciones
+   - Connection strings configurables
+
+5. FUNCIONALIDADES ESPECÍFICAS
+   - CRUD completo para cada entidad
+   - Consultas con filtros y búsquedas
+   - Reportes básicos de inventario y eventos
+   - Validación de disponibilidad de recursos
+   - Cálculo de costos y presupuestos
+
+================================================================
+FASE 5: PRUEBAS Y VALIDACIÓN (PENDIENTE)
+================================================================
+
+INDICACIONES PUNTUALES:
+
+1. PRUEBAS UNITARIAS
+   - Probar cada módulo individualmente
+   - Verificar operaciones CRUD
+   - Validar reglas de negocio
+
+2. PRUEBAS DE INTEGRACIÓN
+   - Probar interacción entre módulos
+   - Verificar integridad de datos
+   - Validar transacciones completas
+
+3. PRUEBAS DE USUARIO
+   - Solicitar feedback de docentes
+   - Probar con escenarios reales
+   - Documentar errores y mejoras
+
+4. VALIDACIÓN DE REQUISITOS
+   - Verificar cumplimiento de objetivos específicos
+   - Confirmar que se resuelven problemas identificados
+   - Validar alineación con anteproyecto
+
+================================================================
+FASE 6: DOCUMENTACIÓN FINAL (PENDIENTE)
+================================================================
+
+INDICACIONES PUNTUALES:
+
+1. DOCUMENTACIÓN TÉCNICA
+   - Manual de instalación
+   - Guía de uso del sistema
+   - Diagramas de base de datos
+   - Código comentado
+
+2. DOCUMENTACIÓN DE USUARIO
+   - Manual para operadores del sistema
+   - Guía de solución de problemas
+   - Tutoriales en video (opcional)
+
+3. INFORME FINAL
+   - Conclusiones del desarrollo
+   - Comparación antes/después
+   - Recomendaciones futuras
+   - Anexos técnicos
+
+================================================================
+RECOMENDACIONES GENERALES
+================================================================
+
+1. PARA ESTUDIANTES DE BACHILLERATO
+   - Mantener código simple y legible
+   - Usar nombres descriptivos para variables y funciones
+   - Comentar código complejo
+   - Seguir convenciones de nomenclatura de C#
+
+2. GESTIÓN DE TIEMPO
+   - Establecer fechas límite para cada fase
+   - Priorizar módulos críticos
+   - Documentar progreso regularmente
+
+3. COLABORACIÓN EN EQUIPO
+   - Definir responsabilidades claras
+   - Usar control de versiones (Git)
+   - Realizar reuniones de seguimiento
+
+4. COMUNICACIÓN CON DOCENTES
+   - Reportar avances semanalmente
+   - Solicitar retroalimentación constante
+   - Documentar decisiones importantes
+
+================================================================
+ESTADO ACTUAL DEL PROYECTO
+================================================================
+
+COMPLETADO:
+✅ Configuración de variables de entorno (.env)
+✅ Creación de scripts SQL (create_database.sql, databaseSaintExperiences.sql)
+✅ Ejecución exitosa de base de datos con datos de prueba
+✅ Análisis completo del anteproyecto
+✅ Documentación inicial (README.md)
+
+EN PROGRESO:
+🔄 Planificación de aplicación de escritorio en C#
+
+PENDIENTE:
+📋 Desarrollo de módulos de la aplicación
+📋 Implementación de interfaz de usuario
+📋 Pruebas y validación
+📋 Documentación final
+
+================================================================
+PRÓXIMOS PASOS RECOMENDADOS
+================================================================
+
+1. Configurar entorno de desarrollo C# (Visual Studio)
+2. Crear proyecto de Windows Forms o WPF
+3. Implementar conexión a base de datos SQL Server
+4. Desarrollar módulo de gestión de clientes (prioridad alta)
+5. Desarrollar módulo de gestión de eventos (prioridad alta)
+6. Implementar módulo de control de inventario
+7. Realizar pruebas integrales
+8. Preparar documentación final para presentación
+
+================================================================
+NOTAS IMPORTANTES
+================================================================
+
+- El servidor SQL Server debe estar instalado y ejecutándose
+- Actualmente se usa autenticación de Windows para ejecutar scripts
+- El usuario 'replicador' requiere configuración adicional en SQL Server
+- Los scripts SQL están diseñados para ser simples y educativos
+- La base de datos contiene datos de prueba realistas para El Salvador
+
+================================================================
+CONTACTO Y SOPORTE
+================================================================
+
+Para consultas adicionales durante el desarrollo:
+- Revisar README.md para comandos y configuraciones
+- Consultar Anteproyecto-PTC-2026.txt para requisitos detallados
+- Verificar scripts SQL en carpeta DB_SCRIPTS
+
+================================================================
+FIN DEL DOCUMENTO DE ASESORÍA
+================================================================
