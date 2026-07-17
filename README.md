@@ -33,6 +33,10 @@ proyecto2026/
 ├── ASESORIA_Y_PLANTEAMIENTO.txt  # Documento de asesoría y fases del proyecto
 ├── ANTEPROYECTO/
 │   └── Anteproyecto-PTC-2026.txt # Documento del anteproyecto
+├── DIAGRAMAS/
+│   ├── diagrama_entidad_relacion.md # Diagrama Entidad-Relación (DER)
+│   ├── diagrama_casos_uso.md     # Diagrama de Casos de Uso
+│   └── diagrama_dominio.md       # Diagrama de Dominio
 ├── Clientes-SaintExp/            # Proyecto C# Windows Forms
 │   ├── Clientes-SaintExp.sln     # Archivo de solución
 │   └── Clientes-SaintExp/        # Proyecto principal
@@ -49,6 +53,32 @@ proyecto2026/
     ├── insertar_10_eventos.sql   # Script para insertar 10 nuevos eventos
     └── consultar_todos_eventos.sql # Script para consultar todos los eventos
 ```
+
+## Diagramas del Sistema
+
+### Diagrama Entidad-Relación (DER)
+- **Archivo:** `DIAGRAMAS/diagrama_entidad_relacion.md`
+- **Entidades:** 7 (Usuarios, ClientesSaintExperiences, Eventos, Ingresos, Inventario, Empleados, LogsSistema)
+- **Relaciones:** 3 principales (Eventos→Clientes, Ingresos→Clientes, Logs→Usuarios)
+- **Formato:** Mermaid (compatible con GitHub)
+- **Contenido:** Estructura completa de la base de datos con atributos y relaciones
+
+### Diagrama de Casos de Uso
+- **Archivo:** `DIAGRAMAS/diagrama_casos_uso.md`
+- **Actores:** 3 (Administrador, Empleado, Cliente)
+- **Casos de Uso:** 28 distribuidos en 7 módulos
+- **Módulos:** Autenticación, Clientes, Eventos, Inventario, Pagos, Empleados, Reportes, Logs
+- **Formato:** Mermaid (compatible con GitHub)
+- **Contenido:** Matriz de permisos y descripción detallada de cada caso de uso
+
+### Diagrama de Dominio
+- **Archivo:** `DIAGRAMAS/diagrama_dominio.md`
+- **Conceptos:** 7 principales del negocio
+- **Reglas de Negocio:** 7 identificadas
+- **Patrones de Diseño:** 4 aplicables
+- **Servicios del Dominio:** 5 principales
+- **Formato:** Mermaid (compatible con GitHub)
+- **Contenido:** Vocabulario del problema y relaciones conceptuales
 
 ## Configuración de Base de Datos
 
