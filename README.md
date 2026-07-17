@@ -46,7 +46,8 @@ proyecto2026/
     ├── crear_tabla_logs.sql      # Script para crear tabla de logs del sistema
     ├── insertar_500_logs.sql     # Script para insertar 500 registros de prueba en logs
     ├── vaciar_logs.sql           # Script para vaciar la tabla LogsSistema
-    └── insertar_10_eventos.sql   # Script para insertar 10 nuevos eventos
+    ├── insertar_10_eventos.sql   # Script para insertar 10 nuevos eventos
+    └── consultar_todos_eventos.sql # Script para consultar todos los eventos
 ```
 
 ## Configuración de Base de Datos
